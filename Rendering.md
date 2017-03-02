@@ -1,0 +1,1 @@
+3D graphics are rendered onto each frame of the video stream
