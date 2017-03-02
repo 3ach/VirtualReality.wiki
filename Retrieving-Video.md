@@ -1,0 +1,1 @@
+Video frames are retrieved one at a time through a webcam
