@@ -1,0 +1,1 @@
+The camera will be calibrated using a checkerboard pattern
